@@ -1,0 +1,23 @@
+[tool.poetry]
+name = "store-api"
+version = "0.1.0"
+description = "Store API with TDD using FastAPI and MongoDB"
+authors = ["Your Name <you@example.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.9"
+fastapi = "^0.104.1"
+motor = "^3.3.2"
+pydantic = "^2.5.0"
+pydantic-settings = "^2.1.0"
+uvicorn = "^0.24.0"
+pymongo = "^4.6.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4.3"
+pytest-asyncio = "^0.21.1"
+httpx = "^0.25.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
